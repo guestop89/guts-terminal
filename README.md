@@ -1,3 +1,9 @@
+## Guts Terminal — Berserk-inspired Unicode terminal banner
+
+Display Guts’ eyes in your terminal with a responsive Python 3 Unicode banner. Works as a shell greeting with Fish, Bash, or Zsh; no extra Python packages required. Customize the width or use plain output. Unofficial Berserk fan art adaptation.
+
+See the screenshot and installation instructions below. Share terminal compatibility feedback in [Issues](https://github.com/guestop89/guts-terminal/issues).
+
 # Guts Terminal
 
 Un bandeau des yeux de Guts pour le terminal, dessiné avec de petits caractères Unicode blancs.
